@@ -315,6 +315,16 @@ Each rule rebuilds the image first, so it always tests the current sources.
 your machine, and `go` is there too: `gofmt -l sources`, `go vet ./...` and
 `go vet -tags bonus_mode ./...` print nothing.
 
+A plain `make` that fails also prints, in yellow, `dependencies missing: run make
+docker-shell to have them all inside the docker container` (`mk/hint.mk`). The build
+runs as always, in a second `make`, and its exit status is kept: the line only comes
+after its errors. Only the plain `make` does it: `make clean`, `make re`, any other
+rule, a Ctrl-C and a `make` inside the container print nothing extra. A mistake in your
+own code shows it too, so read the errors above it first. Without Go, it follows the
+red `go not found ...` message of `mk/colors.mk`: that one says what is missing, this
+one where to find it. `make docker-shell` gives a shell in the Linux image, with Go and
+the program built.
+
 ## Project structure
 
 ```
@@ -324,6 +334,8 @@ mk/                    everything the Makefile includes
                          yellow, explanations blue; clean and fclean say what they remove
   config.mk              names of both programs, Go command and flags, the bonus_mode
                          tag, directories, Docker name
+  hint.mk                the yellow hint of a plain make that fails: use make
+                         docker-shell (see Testing on Linux with Docker)
   sources.mk             source lists: one folder per program, then the shared ones;
                          each program depends
                          on its own, so changing the bonus never rebuilds ./computor_v1
