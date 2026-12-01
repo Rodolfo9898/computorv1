@@ -468,15 +468,15 @@ can start with a build constraint: every file of `sources/bonus/` starts with
 ## Resources
 
 **The subject's topics**
-- Quadratic equation and discriminant - https://en.wikipedia.org/wiki/Quadratic_equation
-- The numerically stable quadratic formula - https://en.wikipedia.org/wiki/Loss_of_significance
-- Complex numbers - https://en.wikipedia.org/wiki/Complex_number
-- Newton's method for square roots - https://en.wikipedia.org/wiki/Methods_of_computing_square_roots
-- Continued fractions - https://en.wikipedia.org/wiki/Continued_fraction
-- Floating point - https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html
+- [Quadratic equation and discriminant](https://en.wikipedia.org/wiki/Quadratic_equation)
+- [The numerically stable quadratic formula](https://en.wikipedia.org/wiki/Loss_of_significance)
+- [Complex numbers](https://en.wikipedia.org/wiki/Complex_number)
+- [Newton's method for square roots](https://en.wikipedia.org/wiki/Methods_of_computing_square_roots)
+- [Continued fractions](https://en.wikipedia.org/wiki/Continued_fraction)
+- [Floating point](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)
 
 **Tools**
-- Go standard library: `strconv`, `regexp`, `fmt`, `bufio` - https://pkg.go.dev/std
-- Docker - https://docs.docker.com/reference/dockerfile/
+- [Go standard library: `strconv`, `regexp`, `fmt`, `bufio`](https://pkg.go.dev/std)
+- [Docker](https://docs.docker.com/reference/dockerfile/)
 
 **Use of AI.** An AI assistant (Claude) reviewed the finished project against the subject, pointed out failures and explained why they did not match the subject, and proposed fixes.
