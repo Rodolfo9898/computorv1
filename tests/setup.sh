@@ -3,6 +3,9 @@
 # Run from the root of the repository, after make. Nothing is written to disk.
 
 # Bytes, not characters: the same results whatever the locale.
+. "$(dirname "${BASH_SOURCE[0]}")/ui.sh"
+
+. "$(dirname "${BASH_SOURCE[0]}")/makefile.sh"
 export LC_ALL=C
 
 COMPUTOR=${COMPUTOR:-./computor_v1}
@@ -24,9 +27,9 @@ command -v timeout >/dev/null && LIMIT=(timeout 10)
 
 check() { # $1 = condition result (0 = ok), $2 = description; a failure shows the output
 	if [ "$1" -eq 0 ]; then
-		echo "  PASS  $2"
+		ui_pass "$2"
 	else
-		echo "  FAIL  $2"
+		ui_fail "$2"
 		printf '%s\n' "$OUTPUT" | head -12 | sed 's/^/        | /'
 		FAILS=$((FAILS + 1))
 	fi

@@ -55,9 +55,9 @@ docker-shell: docker-build
 	@docker run --rm -it $(DOCKER_IMAGE) bash || [ $$? -ne 125 ]
 
 docker-mandatory: docker-build
-	docker run --rm $(DOCKER_IMAGE) bash tests/mandatory.sh
+	docker run --rm -e FORCE_COLOR $(DOCKER_IMAGE) bash tests/mandatory.sh
 
 docker-bonus: docker-build
-	docker run --rm $(DOCKER_IMAGE) bash tests/bonus.sh
+	docker run --rm -e FORCE_COLOR $(DOCKER_IMAGE) bash tests/bonus.sh
 
 .PHONY: all bonus clean fclean re docker-build docker-shell docker-mandatory docker-bonus
