@@ -5,7 +5,7 @@
 COMPUTOR=${COMPUTOR:-./computor_v1_bonus}
 source "$(dirname "$0")/setup.sh"
 
-ui_section "free form entry, graded on its own (p.8): the subject's example, word for word"
+ui_section "free form entry, graded on its own: the subject's example, word for word"
 MODE=(freeform)
 gives "5 + 4 * X + X^2= X^2" "Reduced form: 5 + 4 * X = 0" "Polynomial degree: 1" "The solution is:"
 solves "5 + 4 * X + X^2= X^2" "-1.25"

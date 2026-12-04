@@ -4,7 +4,7 @@
 source "$(dirname "$0")/setup.sh"
 
 makefile_checks
-ui_section "the examples of the subject (p.6)"
+ui_section "the examples of the subject"
 gives "5 * X^0 + 4 * X^1 - 9.3 * X^2 = 1 * X^0" \
 	"Reduced form: 4 * X^0 + 4 * X^1 - 9.3 * X^2 = 0" "Polynomial degree: 2" \
 	"Discriminant is strictly positive, the two solutions are:"
@@ -23,7 +23,7 @@ gives "1 * X^0 + 2 * X^1 + 5 * X^2 = 0" \
 	"Discriminant is strictly negative, the two complex solutions are:" \
 	"x1 = -0.2 + 0.4i" "x2 = -0.2 - 0.4i"
 
-ui_section "zero, negative and non whole coefficients (p.7)"
+ui_section "zero, negative and non whole coefficients"
 gives "6 * X^0 + 11 * X^1 + 5 * X^2 = 1 * X^0 + 1 * X^1" \
 	"Reduced form: 5 * X^0 + 10 * X^1 + 5 * X^2 = 0" "Discriminant is zero, the solution is:"
 solves "6 * X^0 + 11 * X^1 + 5 * X^2 = 1 * X^0 + 1 * X^1" "-1"
@@ -76,7 +76,7 @@ refuses "a sum of coefficients past the largest double" "$big * X^0 + $big * X^0
 gives "$tiny * X^1 = 1 * X^0" "The coefficients are too far apart: a solution does not fit in a double."
 lacks "$tiny * X^1 = 1 * X^0" 'Inf' "no +Inf printed"
 
-ui_section "the standard input, when there is no argument (p.7)"
+ui_section "the standard input, when there is no argument"
 solves_stdin "5 * X^0 + 4 * X^1 = 4 * X^0" "-0.25"
 solves_stdin $'1 * X^2 - 1 * X^0 = 0\n' "1 -1"
 

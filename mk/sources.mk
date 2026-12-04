@@ -10,9 +10,8 @@
 #                                                                              #
 # **************************************************************************** #
 
-# One folder per program, each with its main() in main.go (like push_swap's
-# push_swap/ and bonus/): computor/, and bonus/ for the bonus program. Then the
-# folders both programs share.
+# One folder per program, each with its main() in main.go: computor/, and
+# bonus/ for the bonus program. Then the folders both programs share.
 MANDATORY_DIR = computor
 BONUS_DIR = bonus
 

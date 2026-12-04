@@ -19,7 +19,7 @@ all: $(NAME)
 
 bonus: $(BONUS_NAME)
 
-# One program per folder, as in push_swap: sources/computor for ./computor_v1 and
+# One program per folder: sources/computor for ./computor_v1 and
 # sources/bonus for ./computor_v1_bonus, both using the shared folders of sources/. The
 # files of sources/bonus all start with //go:build bonus_mode: only -tags
 # $(BONUS_TAG), the BONUS_MODE of a C Makefile, compiles them. go build compiles

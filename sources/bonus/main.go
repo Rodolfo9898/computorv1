@@ -15,7 +15,7 @@ import (
 
 // ./computor_v1_bonus, the bonus program (make bonus): every file of sources/bonus
 // starts with //go:build bonus_mode, the BONUS_MODE of a C Makefile, so only
-// go build -tags bonus_mode compiles them. As in the subject (p.8): free form
+// go build -tags bonus_mode compiles them. As in the subject: free form
 // entry, always on and graded on its own (freeform/), then five additional
 // features, one folder each, which the mode turns on:
 //

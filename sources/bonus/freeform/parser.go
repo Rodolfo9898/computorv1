@@ -2,7 +2,7 @@
 
 package freeform
 
-// Free form entry, graded on its own (subject p.8): this parser, and the reduced
+// Free form entry, graded on its own: this parser, and the reduced
 // form written as by hand (natural.go).
 
 import (

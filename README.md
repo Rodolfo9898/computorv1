@@ -21,7 +21,7 @@ never imports Go's `math` package.
 | Bonus | `./computor_v1_bonus [mode] "<equation>"` | Free form entry, and the features of its mode |
 | Bonus | `./computor_v1_bonus [mode]` | The same, with the equation read on the standard input |
 
-Two programs, laid out like push_swap: `make` builds `./computor_v1` from
+Two programs, one folder each: `make` builds `./computor_v1` from
 `sources/computor/`, the mandatory part, and `make bonus` builds `./computor_v1_bonus` from
 `sources/bonus/`. Each folder has its own `main.go`, and both use the shared folders of
 `sources/`. Every file of `sources/bonus/` starts with `//go:build bonus_mode`, the Go form of
@@ -150,7 +150,7 @@ make bonus
 ./computor_v1_bonus [mode]          # the equation read on the standard input
 ```
 
-As the subject asks (p.8): free form entry, graded on its own, then five additional
+As the subject asks: free form entry, graded on its own, then five additional
 features. Free form entry is on in every mode, and each feature is a folder of
 `sources/bonus/` and a mode that turns it on alone; `all`, the default, turns all five on.
 
@@ -451,10 +451,10 @@ passes no hook. The bonus fills them in from its mode: the steps, the factored f
 the check, and fractions for the numbers. No file outside `sources/bonus` imports
 one of its packages.
 
-**Two programs, as in push_swap, and the BONUS_MODE trick with a Go build tag.**
-push_swap has one folder per program, each with its `main.c` (`push_swap/`, and
-`bonus/` for the checker), next to the folders both share; its bonus files are
-wrapped in `#if BONUS_MODE`, and `make bonus` compiles them with `-D BONUS_MODE=1`.
+**Two programs, and the BONUS_MODE trick with a Go build tag.**
+There is one folder per program (`sources/computor/` and `sources/bonus/`), next
+to the folders both share; in a C project the bonus files would be wrapped in
+`#if BONUS_MODE` and compiled with `-D BONUS_MODE=1`, and here a build tag does it.
 Go has one package per folder, and a folder whose files say `package main` is a
 program: `sources/computor/main.go` and `sources/bonus/main.go` are two of them, both named
 `main.go` since they are in different folders. Go has no preprocessor, but a file
